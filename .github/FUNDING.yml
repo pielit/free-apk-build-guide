@@ -1,0 +1,4 @@
+# Sponsor button configuration — GitHub reads this from .github/FUNDING.yml
+# PayPal is not a built-in GitHub funding platform, so it must go under `custom:`
+# as a full URL (a `paypal:` key would be silently dropped).
+custom: ["https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=suhaimibakri%40rocketmail.com&currency_code=USD"]
