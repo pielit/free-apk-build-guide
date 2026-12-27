@@ -98,6 +98,10 @@ In CI, store the keystore as a **base64 GitHub Actions secret** and decode it in
 
 Terjemahan ringkas di [`README_ms.md`](README_ms.md) — cara bina APK Android percuma tanpa Android Studio.
 
+## ☕ Support
+
+Find this useful? You can support continued work via PayPal — every little bit helps: **[Donate via PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=suhaimibakri%40rocketmail.com&currency_code=USD)**.
+
 ## License
 
 [MIT](LICENSE).
